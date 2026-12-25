@@ -46,13 +46,20 @@ Hardware Connections
 Connect the components as follows:
 
 Component| ESP32 connection
-LDR VCC| [Your connection]
-LDR GND| [Your connection]
-LDR DO| [Your GPIO pin]
-OLED VDD| [Your connection]
-OLED GND| [Your connection]
-OLED SCK/SCL| [Your I2C clock pin]
-OLED SDA| [Your I2C data pin]
+
+LDR VCC| 3V3
+
+LDR GND| GND
+
+LDR DO| GPIO27
+
+OLED VDD| 3V3
+
+OLED GND| GND
+
+OLED SCK/SCL| GPIO22
+
+OLED SDA| GPIO21
 
 Software and Tools
 
